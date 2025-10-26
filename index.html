@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0B0B10" />
+  <title>Ariana — viajes, doramas y café</title>
+  <meta name="description" content="Sitio personal de Ariana. Turismo, doramas, café y un mood relajado." />
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Manifiesto e íconos -->
+  <link rel="manifest" href="./site.webmanifest" />
+  <link rel="icon" href="./assets/icons/logo.svg" type="image/svg+xml" />
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="./styles.css" />
+
+  <noscript>
+    <style>
+      .js-only { display: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header" role="banner">
+    <nav class="site-nav" aria-label="Principal">
+      <div class="nav-inner container">
+        <a class="brand" href="#inicio" aria-label="Inicio">Ariana</a>
+        <button class="nav-toggle js-only" aria-controls="nav-list" aria-expanded="false" aria-label="Abrir menú">
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+        <ul id="nav-list" class="nav-list">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#favoritos">Favoritos</a></li>
+          <li><a href="#viajes">Viajes</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="site-main" role="main">
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title">Hola, soy Ariana</h1>
+          <p class="tagline">Pasaporte listo, playlist encendida ☕✈️</p>
+          <p class="subtitle">Turismo, doramas y partidas casuales. Si hay yogurt de mora, mejor.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#viajes">Ver mis viajes</a>
+            <a class="btn btn-ghost" href="#favoritos">Favoritos</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img src="./assets/illustrations/abstract-bg.svg" alt="" decoding="async" loading="eager" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Las secciones se inyectan dinámicamente aquí -->
+    <div id="sections-root" class="sections-root"></div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>© <span id="year"></span> Ariana — Sitio personal</p>
+    </div>
+  </footer>
+
+  <script src="./main.js" defer></script>
+</body>
+</html>

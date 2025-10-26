@@ -1,0 +1,12 @@
+{
+  "name": "Ariana — viajes, doramas y café",
+  "short_name": "Ariana",
+  "description": "Sitio personal estático de Ariana. Turismo, doramas y café.",
+  "start_url": "./index.html",
+  "display": "minimal-ui",
+  "background_color": "#0B0B10",
+  "theme_color": "#7C3AED",
+  "icons": [
+    { "src": "./assets/icons/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
